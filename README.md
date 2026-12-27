@@ -6,7 +6,7 @@
 
 Learning Tools is a growing collection of exam preparation tools, built to be the best of their kind — fast, focused, and free to use. One place for every tool an exam needs, with nothing in the way.
 
-**Use it now: https://abybijo.github.io/learning-tools/**
+**Use it now: [abybijo.github.io/learning-tools](https://abybijo.github.io/learning-tools/)**
 
 ## Why Learning Tools
 
